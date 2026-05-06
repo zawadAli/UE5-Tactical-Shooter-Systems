@@ -24,9 +24,29 @@ A technical demonstration of a third-person shooter framework in Unreal Engine 5
 
 ## 🛠️ Technical Details
 *   **Engine Version:** Unreal Engine 5.x
-*   **Scripting:** Blueprints / C++ (State which one you used most)
-*   **Physics:** Chaos Physics Engine
-*   **VFX:** Niagara System
+*   **Primary Scripting:** C++ (Core gameplay systems, AI controllers, and damage logic)
+*   **Secondary Scripting:** Blueprints (UI implementation and VFX triggering)
+*   **Physics:** Chaos Physics Engine for vehicle dynamics and destruction.
+*   **VFX:** Niagara System for custom disintegration effects.
+
+## 🎮 How to Play
+
+### ⌨️ Controls
+
+| Action | Key |
+| :--- | :--- |
+| **Movement** | `W`, `A`, `S`, `D` |
+| **Sprint** | `Left Shift` (Hold) |
+| **Aim Down Sights** | `Right Click` (Hold) |
+| **Shoot / Fire** | `Left Click` |
+| **Enter/Drive Vehicle** | `F` (Interact) |
+| **Pause / Menu** | `P` |
+
+### 🎯 Objective
+*   **The Hunt:** You must find and eliminate **5 NPC targets** to secure a victory.
+*   **The Threat:** Local Police forces are on high alert. If they neutralize you before you complete your objective, the mission is lost.
+*   **Quality Settings:** Press `P` at any time to adjust the visual quality (Low to Epic) or restart the session.
+
 
 ## 📸 Project Goals
 This project was built as a vertical slice to master:
